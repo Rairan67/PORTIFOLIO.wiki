@@ -1,4 +1,4 @@
-# Portfólio Pessoal — Arquitetura e Estrutura do Site
+# Arquitetura e Estrutura do Site
 
 ## 1. Objetivo
 
